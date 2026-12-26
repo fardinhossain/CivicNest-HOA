@@ -94,7 +94,7 @@ function ViolationsContent() {
     >
       {/* Filter Bar */}
       <section className="civic-card p-4">
-        <div className="grid grid-cols-1 gap-3 md:grid-cols-12">
+        <div className="grid grid-cols-1 items-center gap-3 md:grid-cols-12">
           <div className="relative md:col-span-4">
             <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-[#4B6159]" />
             <input
@@ -111,7 +111,7 @@ function ViolationsContent() {
             aria-label="Filter by status"
             value={statusFilter}
             onChange={(e) => setStatusFilter(e.target.value)}
-            className="h-11 rounded-xl border border-[#0B3D2E]/15 bg-white px-3 text-xs font-semibold text-[#0B3D2E] md:col-span-2"
+            className="h-11 w-full rounded-xl border border-[#0B3D2E]/15 bg-white px-3 py-0 text-xs leading-normal font-semibold text-[#0B3D2E] md:col-span-2"
           >
             <option value="All">All Statuses</option>
             {ALL_STATUSES.map((s) => (
@@ -125,7 +125,7 @@ function ViolationsContent() {
             aria-label="Filter by category"
             value={categoryFilter}
             onChange={(e) => setCategoryFilter(e.target.value)}
-            className="h-11 rounded-xl border border-[#0B3D2E]/15 bg-white px-3 text-xs font-semibold text-[#0B3D2E] md:col-span-2"
+            className="h-11 w-full rounded-xl border border-[#0B3D2E]/15 bg-white px-3 py-0 text-xs leading-normal font-semibold text-[#0B3D2E] md:col-span-2"
           >
             <option value="All">All Categories</option>
             {VIOLATION_CATEGORIES.map((c) => (
@@ -139,7 +139,7 @@ function ViolationsContent() {
             aria-label="Filter by severity"
             value={severityFilter}
             onChange={(e) => setSeverityFilter(e.target.value)}
-            className="h-11 rounded-xl border border-[#0B3D2E]/15 bg-white px-3 text-xs font-semibold text-[#0B3D2E] md:col-span-2"
+            className="h-11 w-full rounded-xl border border-[#0B3D2E]/15 bg-white px-3 py-0 text-xs leading-normal font-semibold text-[#0B3D2E] md:col-span-2"
           >
             <option value="All">All Severities</option>
             {SEVERITY_LEVELS.map((sev) => (
@@ -153,7 +153,7 @@ function ViolationsContent() {
             aria-label="Filter by block"
             value={blockFilter}
             onChange={(e) => setBlockFilter(e.target.value)}
-            className="h-11 rounded-xl border border-[#0B3D2E]/15 bg-white px-3 text-xs font-semibold text-[#0B3D2E] md:col-span-2"
+            className="h-11 w-full rounded-xl border border-[#0B3D2E]/15 bg-white px-3 py-0 text-xs leading-normal font-semibold text-[#0B3D2E] md:col-span-2"
           >
             <option value="All">All Blocks</option>
             {BLOCK_IDS.map((b) => (

@@ -62,6 +62,7 @@ export default function DashboardPage() {
       { label: "Fine Issued", value: counts("Fine Issued"), color: "#E11D48" },
       { label: "Appealed", value: counts("Appealed"), color: "#7C3AED" },
       { label: "Resolved", value: counts("Resolved"), color: "#059669" },
+      { label: "Dismissed", value: counts("Dismissed"), color: "#78716C" },
     ];
   }, [data.violations]);
 

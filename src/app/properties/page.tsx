@@ -73,7 +73,7 @@ function PropertiesContent() {
       subtitle="All 24 plots across Blocks A–D with live compliance status, fine totals, and 90-day repeat-offender flags."
     >
       <section className="civic-card p-4">
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-12">
+        <div className="grid grid-cols-1 items-center gap-3 sm:grid-cols-12">
           <div className="relative sm:col-span-6">
             <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-[#4B6159]" />
             <input
@@ -89,7 +89,7 @@ function PropertiesContent() {
             aria-label="Filter by block"
             value={blockFilter}
             onChange={(e) => setBlockFilter(e.target.value)}
-            className="h-11 rounded-xl border border-[#0B3D2E]/15 bg-white px-3 text-xs font-semibold text-[#0B3D2E] sm:col-span-3"
+            className="h-11 w-full rounded-xl border border-[#0B3D2E]/15 bg-white px-3 py-0 text-xs leading-normal font-semibold text-[#0B3D2E] sm:col-span-3"
           >
             <option value="All">All Blocks (A–D)</option>
             {BLOCK_IDS.map((b) => (
@@ -102,7 +102,7 @@ function PropertiesContent() {
             aria-label="Filter by compliance status"
             value={statusFilter}
             onChange={(e) => setStatusFilter(e.target.value)}
-            className="h-11 rounded-xl border border-[#0B3D2E]/15 bg-white px-3 text-xs font-semibold text-[#0B3D2E] sm:col-span-3"
+            className="h-11 w-full rounded-xl border border-[#0B3D2E]/15 bg-white px-3 py-0 text-xs leading-normal font-semibold text-[#0B3D2E] sm:col-span-3"
           >
             <option value="All">All Statuses</option>
             <option value="Repeat Offender">Repeat Offender</option>

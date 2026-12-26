@@ -84,7 +84,7 @@ export default function LandingPage() {
                   <span className="relative z-10">Every fine fair.</span>
                   <span
                     aria-hidden="true"
-                    className="absolute right-0 bottom-1 left-0 z-0 h-2.5 rounded-full bg-[#E8A33D]/85"
+                    className="absolute right-0 -bottom-0.5 left-0 z-0 h-2 rounded-full bg-[#E8A33D]/90"
                   />
                 </span>{" "}
                 Every decision on record.
