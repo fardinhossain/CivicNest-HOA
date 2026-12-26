@@ -9,14 +9,14 @@ import { useCivicStore } from "@/lib/store/CivicStoreContext";
 
 export default function DemoAdminPage() {
   const router = useRouter();
-  const { setRole, metrics } = useCivicStore();
+  const { role, setRole, metrics } = useCivicStore();
 
   useEffect(() => {
-    setRole("Admin");
-  }, [setRole]);
+    if (role !== "Admin") setRole("Admin");
+  }, [role, setRole]);
 
   const enterNow = () => {
-    setRole("Admin");
+    if (role !== "Admin") setRole("Admin");
     router.push("/admin");
   };
 

@@ -194,7 +194,12 @@ export function CivicStoreProvider({ children }: { children: React.ReactNode }) 
 
   const pushToast = useCallback((toast: Omit<ToastMessage, "id">) => {
     const id = `toast-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
-    setToasts((prev) => [...prev.slice(-3), { ...toast, id }]);
+    setToasts((prev) => {
+      if (prev.some((t) => t.title === toast.title && t.description === toast.description)) {
+        return prev;
+      }
+      return [...prev.slice(-3), { ...toast, id }];
+    });
     if (typeof window !== "undefined") {
       window.setTimeout(() => {
         setToasts((prev) => prev.filter((t) => t.id !== id));
@@ -208,12 +213,15 @@ export function CivicStoreProvider({ children }: { children: React.ReactNode }) 
 
   const setRole = useCallback(
     (nextRole: UserRole) => {
-      setRoleState(nextRole);
-      try {
-        window.localStorage.setItem(ROLE_STORAGE_KEY, nextRole);
-      } catch {
-        // ignore
-      }
+      setRoleState((prev) => {
+        if (prev === nextRole) return prev;
+        try {
+          window.localStorage.setItem(ROLE_STORAGE_KEY, nextRole);
+        } catch {
+          // ignore
+        }
+        return nextRole;
+      });
       pushToast({
         title: `Switched role to ${nextRole}`,
         description:

@@ -9,15 +9,15 @@ import { useCivicStore } from "@/lib/store/CivicStoreContext";
 
 export default function DemoUserPage() {
   const router = useRouter();
-  const { setRole, setActiveResidentId } = useCivicStore();
+  const { role, setRole, setActiveResidentId } = useCivicStore();
 
   useEffect(() => {
-    setRole("Resident");
+    if (role !== "Resident") setRole("Resident");
     setActiveResidentId("RES-01");
-  }, [setActiveResidentId, setRole]);
+  }, [role, setActiveResidentId, setRole]);
 
   const enterNow = () => {
-    setRole("Resident");
+    if (role !== "Resident") setRole("Resident");
     setActiveResidentId("RES-01");
     router.push("/resident");
   };

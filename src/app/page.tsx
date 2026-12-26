@@ -81,13 +81,11 @@ export default function LandingPage() {
               <h1 className="mt-6 text-4xl leading-[1.1] font-bold tracking-tight sm:text-5xl lg:text-[56px]">
                 Every violation noticed.{" "}
                 <span className="relative inline-block">
-                  Every fine fair.
+                  <span className="relative z-10">Every fine fair.</span>
                   <span
                     aria-hidden="true"
-                    className="absolute right-0 bottom-1 left-0 h-2.5 rounded-full bg-[#E8A33D]/85"
-                    style={{ zIndex: 0 }}
+                    className="absolute right-0 bottom-1 left-0 z-0 h-2.5 rounded-full bg-[#E8A33D]/85"
                   />
-                  <span className="relative z-10"></span>
                 </span>{" "}
                 Every decision on record.
               </h1>

@@ -74,7 +74,7 @@ export default function AuditTrailPage() {
             aria-label="Filter by action type"
             value={actionFilter}
             onChange={(e) => setActionFilter(e.target.value)}
-            className="h-11 rounded-xl border border-[#0B3D2E]/15 bg-white px-3 text-xs font-semibold text-[#0B3D2E] sm:col-span-4"
+            className="h-11 rounded-xl border border-[#0B3D2E]/15 bg-white px-3 py-2 text-xs font-semibold text-[#0B3D2E] sm:col-span-4"
           >
             <option value="All">All Action Types</option>
             {ACTION_OPTIONS.map((act) => (
@@ -87,7 +87,7 @@ export default function AuditTrailPage() {
             aria-label="Filter by actor role"
             value={roleFilter}
             onChange={(e) => setRoleFilter(e.target.value)}
-            className="h-11 rounded-xl border border-[#0B3D2E]/15 bg-white px-3 text-xs font-semibold text-[#0B3D2E] sm:col-span-3"
+            className="h-11 rounded-xl border border-[#0B3D2E]/15 bg-white px-3 py-2 text-xs font-semibold text-[#0B3D2E] sm:col-span-3"
           >
             <option value="All">All Roles</option>
             <option value="Admin">Admin</option>
